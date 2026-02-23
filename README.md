@@ -1,19 +1,19 @@
-# Assignment 3: Functions & Modules in Python
+# Assignment 4: Files, Exceptions, and Errors in Python
 
-This repository contains Python scripts demonstrating the use of functions and modules.
+This repository contains Python scripts demonstrating file handling and error management.
 
 ## Programs Included
 
-### 1. Factorial Calculator
-**File:** `factorial.py`
-**Description:**  
-  Defines a function `factorial(n)` that calculates the factorial of a given number using a loop. The program takes user input and prints the factorial.
-
-
-### 2. Math Module Demonstration
- **File:** `math_module_demo.py`
+### 1. Read File with Error Handling
+ **File:** `read_file.py`
  **Description:**  
-Uses Python’s built-in `math` module to calculate:
- Square root of a number
- Natural logarithm (log base e)
-Sine of the number (in radians)
+  Attempts to open and read a file named `sample.txt`.  
+   If the file exists, prints its content line by line.  
+   If the file does not exist, displays an error message.  
+
+### 2. Write and Append Data to a File
+ **File:** `write_append_file.py`
+ **Description:**  
+ Takes user input and writes it to `output.txt`.  
+ Appends additional data to the same file.  
+ Reads and displays the final content of the file.  

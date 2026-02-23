@@ -1,12 +1,14 @@
-# math_module_demo.py
+# write_append_file.py
+user_input = input("Enter some data: ")
+with open("output.txt", "w") as file:
+    file.write(user_input + "\n")
 
-import math
-num = float(input("Enter a number: "))
-sqrt_val = math.sqrt(num)
-log_val = math.log(num)  
-sine_val = math.sin(num)  
+#  Appending additional data
+with open("output.txt", "a") as file:
+    file.write("This is appended data.\n")
 
-# Step 2: Display results
-print(f"Square root of {num}: {sqrt_val}")
-print(f"Natural logarithm of {num}: {log_val}")
-print(f"Sine of {num} radians: {sine_val}")
+# display final content
+with open("output.txt", "r") as file:
+    content = file.read()
+    print("Final content of output.txt:\n")
+    print(content)
