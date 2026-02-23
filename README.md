@@ -1,19 +1,21 @@
-# Assignment 4: Files, Exceptions, and Errors in Python
+# Assignment: Module 6 - Data Structures and Strings in Python
 
-This repository contains Python scripts demonstrating file handling and error management.
+This repository contains Python scripts demonstrating dictionaries and list slicing.
 
 ## Programs Included
 
-### 1. Read File with Error Handling
- **File:** `read_file.py`
- **Description:**  
-  Attempts to open and read a file named `sample.txt`.  
-   If the file exists, prints its content line by line.  
-   If the file does not exist, displays an error message.  
+### 1. Student Marks Dictionary
+- **File:** `task1.py`
+- **Description:**  
+  Creates a dictionary with student names as keys and marks as values.  
+  - Prompts user to enter a student’s name.  
+  - Displays marks if found, otherwise shows an error message.  
 
-### 2. Write and Append Data to a File
- **File:** `write_append_file.py`
- **Description:**  
- Takes user input and writes it to `output.txt`.  
- Appends additional data to the same file.  
- Reads and displays the final content of the file.  
+
+### 2. List Slicing Demonstration
+- **File:** `Task2.py`
+- **Description:**  
+- Creates a list of numbers from 1 to 10.  
+- Extracts the first five elements.  
+- Reverses the extracted list.  
+- Prints both lists.  

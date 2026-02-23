@@ -1,14 +1,12 @@
-# write_append_file.py
-user_input = input("Enter some data: ")
-with open("output.txt", "w") as file:
-    file.write(user_input + "\n")
+#Creating list of numbers from 1 to 10
+numbers = list(range(1, 11))
 
-#  Appending additional data
-with open("output.txt", "a") as file:
-    file.write("This is appended data.\n")
+#  Extract first five elements
+first_five = numbers[:5]
 
-# display final content
-with open("output.txt", "r") as file:
-    content = file.read()
-    print("Final content of output.txt:\n")
-    print(content)
+# Reverse extracted elements
+reversed_list = first_five[::-1]
+
+#  Print results
+print("Extracted list:", first_five)
+print("Reversed list:", reversed_list)
