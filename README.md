@@ -1,20 +1,12 @@
-### 2. Basic Arithmetic Operations
-- **File:** `arithmetic.py`
-- **Description:**  
-This program takes two numbers as input and performs the following operations:
-- Addition
-- Subtraction
-- Multiplication
-- Division
-- **Example Run:**
-### 1. Personalized Greeting
-- **File:** `assignment2.py`
-- **Description:**  
-  This program takes a user's first name and last name as input, concatenates them into a full name, and prints a personalized greeting message.
-- **Example Run:**
+## Programs Included
 
-## How to Run
-1. Clone the repository.
-2. Navigate to the project folder.
-3. Run the desired program using:
-### python name.py
+### 1. Even or Odd Checker
+ **File:** `even_odd.py`
+ **Description:**  
+  Takes an integer input from the user and checks whether it is even or odd using an if-else statement.
+
+
+### 2. Sum of Integers from 1 to 50
+ **File:** `sum_1_to_50.py`
+ **Description:**  
+Uses a for loop to calculate the sum of integers from 1 to 50 and displays the result.
