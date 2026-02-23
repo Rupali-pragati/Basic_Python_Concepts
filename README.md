@@ -1,12 +1,19 @@
+# Assignment 3: Functions & Modules in Python
+
+This repository contains Python scripts demonstrating the use of functions and modules.
+
 ## Programs Included
 
-### 1. Even or Odd Checker
- **File:** `even_odd.py`
- **Description:**  
-  Takes an integer input from the user and checks whether it is even or odd using an if-else statement.
+### 1. Factorial Calculator
+**File:** `factorial.py`
+**Description:**  
+  Defines a function `factorial(n)` that calculates the factorial of a given number using a loop. The program takes user input and prints the factorial.
 
 
-### 2. Sum of Integers from 1 to 50
- **File:** `sum_1_to_50.py`
+### 2. Math Module Demonstration
+ **File:** `math_module_demo.py`
  **Description:**  
-Uses a for loop to calculate the sum of integers from 1 to 50 and displays the result.
+Uses Python’s built-in `math` module to calculate:
+ Square root of a number
+ Natural logarithm (log base e)
+Sine of the number (in radians)
